@@ -1,0 +1,205 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box ;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(4,144,139,0.4),
+    rgba(40,15,229,0.4)),url(background.jpg);;
+    background-size: cover;
+    padding: 10px 8%;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.logo{
+    position: relative;
+    font-size: 34px;
+    font-weight: 400;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+
+nav ul{
+    list-style: none;
+    width: 100%;
+    text-align: center;
+    padding-right: 60px;
+}
+nav ul li{
+    display: inline-block;
+    margin: 30px 20px;
+}
+nav ul li a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    border-bottom: 3px solid white;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px ;
+    border: 0;
+    outline: 0;
+    font-size: 20px;
+    border-radius: 5px;
+    background: #07eec4;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-right: 10px;
+}
+.btn:hover{
+    transform: scale(1.05)
+}
+
+a.active{
+    color: #07eec4;
+    border-bottom: 3px solid #07eec4;
+    font-size: 35px;
+}
+.btn i{
+    width: 20px;
+    margin-right: 10px;
+}
+
+.content{
+    margin-top: 10%;
+    color: white;
+    max-width: 700px;
+}
+.content h1{
+    font-size: 70;
+    font-weight: 600;
+    line-height: 90px;
+    margin-bottom: 20px;
+}
+.content form{
+    display: flex;
+    align-items: center;
+    background-color:white;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 30px;
+}
+.content from input{
+    border: 0;
+    outline: 0;
+    width: 100%;
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+.content from .btn{
+    font-size: 15px;
+    padding: 10px 30px;
+}
+ .content img{
+    width: 550px;
+    transform: rotateY(180deg);
+    position:absolute;
+    right: 100px;
+    top: 35%;
+ }
+
+
+
+ /* Staff style */
+ body {
+    background-image: url('background.jpg'); /* or just 'airline-bg.jpg' if it's in the root */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #000;
+    background: linear-gradient(rgba(4,144,139,0.4), rgba(40,15,229,0.4)), url('background.jpg') no-repeat center center/cover;
+      min-height: 100vh;
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .table-container {
+    margin-top: 50px;
+  }
+  
+  .btn-sm {
+    font-size: 0.8rem;
+  }
+  
+  #searchForm {
+    max-width: 500px;
+    margin: 40px auto;
+  }
+  
+
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(6px);
+  }
+  
+  .logo {
+    position: absolute;
+    left: 50px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+  }
+  
+  .nav-center ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-center ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  
+  .nav-center ul li a:hover,
+  .nav-center ul li a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  .container {
+    margin-top: 50px; /* Pushes content below the fixed header */
+  }
+
+ 
